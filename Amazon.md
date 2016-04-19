@@ -1,0 +1,1 @@
+We will use the [Amazon Product Advertising API](http://docs.aws.amazon.com/AWSECommerceService/latest/DG/Welcome.html).
